@@ -1,9 +1,9 @@
-<!-- Le différents types de tableau en PHP -->
+
 
 <!-- ---------------------------Tableaux Indexés------------------------------------ -->
 <?php
     $fruits = ["pomme", "banane", "cerise"];
-    echo $fruits[0]; // Affiche "pomme" car c'est l'index 0   
+    echo $fruits[0]; 
 ?>
 
 <br>
@@ -15,7 +15,7 @@
         "age" => 25,
         "email" => "alice@example.com"
     ];
-    echo $utilisateur["prenom"]; // Affiche "Alice"    
+    echo $utilisateur["prenom"]; 
 ?>
 
 <br>
@@ -34,5 +34,5 @@
             "email" => "bob@example.com"
         ]
     ];
-    echo $utilisateurs[0]["email"]; // Affiche "alice@example.com"    
+    echo $utilisateurs[0]["email"]; 
 ?>

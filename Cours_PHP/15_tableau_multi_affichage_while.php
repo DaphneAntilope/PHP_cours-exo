@@ -42,25 +42,3 @@
         $counter++;
     }
 ?>
-
-
-<!-- Explication détaillée :
-
-Tableau multidimensionnel : Le tableau $users contient des sous-tableaux avec des informations sur chaque utilisateur.
-
-Clés et valeurs : Chaque sous-tableau a des clés (prenom, age, email, mdp, photo) associées à leurs valeurs respectives.
-
-Nombre de lignes : La variable $lines est définie pour traiter trois utilisateurs.
-
-Compteur : Initialisé à 0, il sert à parcourir les utilisateurs.
-
-Boucle while : Elle itère tant que le compteur est inférieur à $lines.
-
-Affichage de l'image : Utilise la balise <img> avec le chemin de la photo correspondant à l'utilisateur courant.
-
-Message de bienvenue : Affiche un message personnalisé pour chaque utilisateur.
-
-Incrémentation : Augmente le compteur pour passer à l'utilisateur suivant. -->
-
-
-<?php /*contenu de la balise*/ ?>
